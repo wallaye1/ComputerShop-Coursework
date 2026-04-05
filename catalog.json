@@ -1,0 +1,110 @@
+[
+  {
+    "Model": "OptiPlex 7090",
+    "CaseType": 1,
+    "Id": 1,
+    "Manufacturer": "Dell",
+    "Ram": 16,
+    "Disk": "512GB",
+    "Cores": 8,
+    "Price": 28500,
+    "IsAvailable": true,
+    "type": "PC"
+  },
+  {
+    "Model": "EliteDesk 800",
+    "CaseType": 0,
+    "Id": 2,
+    "Manufacturer": "HP",
+    "Ram": 32,
+    "Disk": "1TB",
+    "Cores": 12,
+    "Price": 45000,
+    "IsAvailable": true,
+    "type": "PC"
+  },
+  {
+    "Model": "ROG Strix",
+    "CaseType": 2,
+    "Id": 3,
+    "Manufacturer": "ASUS",
+    "Ram": 8,
+    "Disk": "256GB",
+    "Cores": 4,
+    "Price": 15000,
+    "IsAvailable": false,
+    "type": "PC"
+  },
+  {
+    "Model": "ThinkCentre M90q",
+    "CaseType": 3,
+    "Id": 4,
+    "Manufacturer": "Lenovo",
+    "Ram": 16,
+    "Disk": "1TB",
+    "Cores": 6,
+    "Price": 22000,
+    "IsAvailable": true,
+    "type": "PC"
+  },
+  {
+    "ScreenDiagonal": 15.6,
+    "Speakers": "Stereo 2W",
+    "Id": 5,
+    "Manufacturer": "ASUS",
+    "Ram": 16,
+    "Disk": "512GB",
+    "Cores": 8,
+    "Price": 32000,
+    "IsAvailable": true,
+    "type": "Laptop"
+  },
+  {
+    "ScreenDiagonal": 17.3,
+    "Speakers": "Harman Kardon 4W",
+    "Id": 6,
+    "Manufacturer": "ASUS",
+    "Ram": 32,
+    "Disk": "1TB",
+    "Cores": 12,
+    "Price": 55000,
+    "IsAvailable": false,
+    "type": "Laptop"
+  },
+  {
+    "ScreenDiagonal": 14,
+    "Speakers": "Stereo 1.5W",
+    "Id": 7,
+    "Manufacturer": "Dell",
+    "Ram": 8,
+    "Disk": "256GB",
+    "Cores": 4,
+    "Price": 18500,
+    "IsAvailable": true,
+    "type": "Laptop"
+  },
+  {
+    "ScreenDiagonal": 15.6,
+    "Speakers": "Bang \u0026 Olufsen 2W",
+    "Id": 8,
+    "Manufacturer": "HP",
+    "Ram": 16,
+    "Disk": "512GB",
+    "Cores": 8,
+    "Price": 26000,
+    "IsAvailable": true,
+    "type": "Laptop"
+  },
+  {
+    "Model": "Computer",
+    "CaseType": 3,
+    "Id": 9,
+    "Manufacturer": "Asus",
+    "Ram": 16,
+    "Disk": "512",
+    "Cores": 4,
+    "Price": 15000,
+    "IsAvailable": true,
+    "type": "PC"
+  }
+]

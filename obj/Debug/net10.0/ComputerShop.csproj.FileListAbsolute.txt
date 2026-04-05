@@ -1,0 +1,14 @@
+C:\Users\Max\Documents\Проект\ComputerShop\bin\Debug\net10.0\ComputerShop.exe
+C:\Users\Max\Documents\Проект\ComputerShop\bin\Debug\net10.0\ComputerShop.deps.json
+C:\Users\Max\Documents\Проект\ComputerShop\bin\Debug\net10.0\ComputerShop.runtimeconfig.json
+C:\Users\Max\Documents\Проект\ComputerShop\bin\Debug\net10.0\ComputerShop.dll
+C:\Users\Max\Documents\Проект\ComputerShop\bin\Debug\net10.0\ComputerShop.pdb
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\ComputerShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\ComputerShop.AssemblyInfoInputs.cache
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\ComputerShop.AssemblyInfo.cs
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\ComputerShop.csproj.CoreCompileInputs.cache
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\ComputerShop.dll
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\refint\ComputerShop.dll
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\ComputerShop.pdb
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\ComputerShop.genruntimeconfig.cache
+C:\Users\Max\Documents\Проект\ComputerShop\obj\Debug\net10.0\ref\ComputerShop.dll
