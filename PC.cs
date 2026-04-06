@@ -1,5 +1,4 @@
-namespace ComputerShop;
-
+namespace ComputerShopWPF;
 // Клас для настільного ПК
 public class PC : Computer
 {

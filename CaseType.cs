@@ -1,4 +1,4 @@
-namespace ComputerShop;
+namespace ComputerShopWPF;
 
 // Тип корпусу для настільного ПК
 public enum CaseType

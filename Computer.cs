@@ -1,5 +1,4 @@
-namespace ComputerShop;
-
+namespace ComputerShopWPF;
 // Базовий абстрактний клас для всіх комп'ютерів
 public abstract class Computer
 {

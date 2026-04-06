@@ -1,5 +1,4 @@
-namespace ComputerShop;
-
+namespace ComputerShopWPF;
 // Клас для ноутбуків
 public class Laptop : Computer
 {
